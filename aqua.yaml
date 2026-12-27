@@ -13,4 +13,4 @@ packages:
 - name: hadolint/hadolint@v2.15.1
 - name: kubernetes-sigs/kind@v0.33.0
 - name: kubernetes/kubectl@v1.37.2
-- name: koalaman/shellcheck@v0.11.0
+- name: koalaman/shellcheck@v0.12.0
